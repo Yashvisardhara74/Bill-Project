@@ -1,0 +1,12 @@
+Order ID,Customer Name,Product Name,Quantity,Price,GST,Total Amount
+3,princy,TV,1,50000.0,null,null
+4,ysv,AC,2,50000.0,null,null
+5,ys,AC,2,50000.0,9000.0,59000.0
+1,ysv,AC,2,50000.0,9000.0,59000.0
+2,ysv,Mobile,5,20000.0,3600.0,23600.0
+3,nitu,TV,5,50000.0,9000.0,59000.0
+4,princy,Fridge,6,30000.0,5400.0,35400.0
+5,kishu,Fridge,5,30000.0,5400.0,35400.0
+6,vishu,Mobile,2,20000.0,3600.0,23600.0
+7,nishu,Mobile,2,20000.0,3600.0,23600.0
+8,riya,Mobile,2,20000.0,3600.0,23600.0
